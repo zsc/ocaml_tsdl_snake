@@ -1,0 +1,39 @@
+# OCaml build artifacts
+_build/
+*.byte
+*.native
+
+# Dune build artifacts
+.merlin
+.merlin-conf
+dune-project.user
+
+# Editor files
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# OCaml specific
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.a
+*.o
+*.annot
+*.cmti
+*.cmt
+
+# opam
+_opam/
+
+# Generated files
+*.install
+
+# Logs
+*.log

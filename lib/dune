@@ -1,0 +1,4 @@
+(library
+ (public_name tsdl_snake)
+ (name tsdl_snake)
+ (libraries tsdl))
